@@ -1,0 +1,30 @@
+# Build output
+build/
+out/
+
+# CMake generated files
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+build.ninja
+.ninja_deps
+.ninja_log
+.ninja/
+
+# Compiled output
+*.o
+*.elf
+*.hex
+*.bin
+*.map
+*.lst
+*.d
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
